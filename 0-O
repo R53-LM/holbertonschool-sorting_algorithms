@@ -1,0 +1,13 @@
+# Les complexités temporelles de l'algorithme de tri par bulles:
+
+## Meilleur des cas
+Le tableau est déjà trié dans l'ordre croissant.
+O(n)
+
+## Cas moyen
+Le tableau contient des nombres dans un ordre aléatoire.
+O(n^²)
+
+## Pire des cas
+Le tableau est trié dans l'ordre décroissant.
+0(n^²)
