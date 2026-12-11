@@ -8,20 +8,23 @@
  */
 void bubble_sort(int *array, size_t size)
 {
-	size_t index;
+	size_t index, pass;
 	int stock;
 
 	if (array == NULL || size < 2)
 		return;
 
-	for (index = 0; index < (size - 1) ; index++)
+	for (pass = 0; pass < (size - 1); pass++)
 	{
-		if (array[index] > array[index + 1])
+		for (index = 0; index < (size - 1); index++)
 		{
-			stock = array[index];
-			array[index] = array[index + 1];
-			array[index + 1] = stock;
-			print_array(array, size);
+			if (array[index] > array[index + 1])
+			{
+				stock = array[index];
+				array[index] = array[index + 1];
+				array[index + 1] = stock;
+				print_array(array, size);
+			}
 		}
 	}
 }
