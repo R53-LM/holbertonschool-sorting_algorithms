@@ -12,14 +12,13 @@ void insertion_sort_list(listint_t **list)
 		return;
 
 	node = (*list)->next;
-
 	while (node != NULL)
 	{
 		next_node = node->next;
-
 		while (node->prev != NULL && node->prev->n > node->n)
 		{
-			/* Exemple : node = 71
+			/*
+			 * Exemple : node = 71
 			 * AVANT :  48 <-> 99 <-> 71 <-> 13
 			 *           P      A      B      N
 			 * APRES :  48 <-> 71 <-> 99 <-> 13
