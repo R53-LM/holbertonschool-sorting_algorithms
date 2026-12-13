@@ -29,7 +29,7 @@ static int partition(int *array, int low, int high, size_t size)
 			i++;
 		}
 	}
-	if (i != high)
+	if (array[i] != pivot)
 	{
 		stock = array[i];
 		array[i] = array[high];
