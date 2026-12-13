@@ -53,8 +53,8 @@ static void trie(int *array, int low, int high, size_t size)
 	if (low < high)
 	{
 		pos = partition(array, low, high, size);
-		trie(array, low, (pos-1), size);
-		trie(array, (pos+1), high, size);
+		trie(array, low, (pos - 1), size);
+		trie(array, (pos + 1), high, size);
 	}
 }
 
@@ -69,5 +69,5 @@ void quick_sort(int *array, size_t size)
 	if (array == NULL || size < 2)
 		return;
 
-	trie(array, 0, (size-1), size);
+	trie(array, 0, (size - 1), size);
 }
